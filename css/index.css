@@ -1,0 +1,389 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+}
+
+/* Navbar */
+
+.nav-bar {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    padding-block: 30px;
+
+    a {
+        font-family: "Open Sans", sans-serif;
+        color: black;
+        font-size: 16px;
+    }
+
+    a:hover {
+        color: #259bca;
+    }
+
+    .active {
+        color: #71c1d2;
+    }
+}
+
+
+/* Hero Section */
+
+.hero {
+    width: 100%;
+    background-image: url("../imgss/WhatsApp Image 2026-11-23 at 9.08.35 PM (1).jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-block: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .hero-content {
+        width: 65%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+
+        h1 {
+            color: white;
+            font-family: "Raleway", sans-serif;
+            font-size: 48px;
+            font-weight: 400;
+            line-height: 52.8px;
+        }
+
+        .read-btn {
+            color: white;
+            font-family: "Montserrat", sans-serif;
+            background-color: transparent;
+            border: 4px solid white;
+            border-radius: 40px;
+            padding: 1rem 3rem;
+            font-weight: 700;
+            font-size: 16px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .read-btn:hover {
+            border-color: transparent;
+            color: rgb(230, 230, 230);
+            cursor: pointer;
+        }
+    }
+}
+
+
+/* Get in Touch Section */
+
+.get-in-touch {
+    width: 100%;
+    background-color: #f0f0f0;
+    padding-block: 60px;
+    font-family: "Open Sans", sans-serif;
+
+    .section-title {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+        margin-bottom: 40px;
+
+        h2 {
+            font-family: "Raleway", sans-serif;
+            font-size: 45px;
+            font-weight: 400;
+        }
+
+        p {
+            width: 60%;
+            font-size: 16px;
+            line-height: 25.6px;
+        }
+    }
+
+    .cards {
+        display: flex;
+        justify-content: space-between;
+
+        .card {
+            width: 31.5%;
+            background-color: white;
+            border-radius: 40px;
+            padding: 30px 15px 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+
+            .card-icon {
+                width: 80px;
+                height: 80px;
+                background-color: #71c1d2;
+                border-radius: 50%;
+                color: white;
+                font-size: 40px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            h3 {
+                font-family: "Raleway", sans-serif;
+                font-size: 20px;
+                font-weight: 700;
+                margin-top: 30px;
+                margin-bottom: 35px;
+            }
+
+            p {
+                color: #71c1d2;
+                font-size: 18px;
+                margin-bottom: 10px;
+            }
+
+            a,
+            h4 {
+                color: black;
+                font-size: 16px;
+                font-family: "Open Sans", sans-serif;
+                font-weight: 600;
+                line-height: 2;
+            }
+
+            a:hover {
+                color: #f0bf4c;
+            }
+        }
+    }
+}
+
+
+/* Success Section */
+
+.success {
+    width: 100%;
+    background-color: white;
+    padding-block: 80px;
+    text-align: center;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        a {
+            width: 60px;
+            height: 60px;
+            background-color: #71c1d2;
+            color: white;
+            border-radius: 50%;
+            font-size: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+
+    h2 {
+        font-family: "Raleway", sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+    p {
+        width: 80%;
+        font-family: "Open Sans", sans-serif;
+        font-size: 16px;
+        line-height: 25.6px;
+    }
+}
+
+
+/* Contact Us Section */
+
+.contact {
+    width: 100%;
+    background-image: url("../imgss/WhatsApp Image 2026-11-23 at 9.08.35 PM.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+
+    .contact-box {
+        width: 740px;
+        background-color: white;
+        border-radius: 50px;
+        padding: 30px;
+
+        h1 {
+            font-size: 30px;
+            font-weight: 700;
+            text-align: center;
+            font-family: "Ubuntu", sans-serif;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+
+            label {
+                margin-bottom: 2px;
+                font-family: "Open Sans", sans-serif;
+                text-transform: capitalize;
+            }
+
+            .input-groups {
+                display: flex;
+                gap: 20px;
+
+                .input-group {
+                    width: 50%;
+                    display: flex;
+                    flex-direction: column;
+
+                    input {
+                        width: 100%;
+                        height: 46px;
+                        border-radius: 20px;
+                        background-color: #f2f2f2;
+                        border: none;
+                        padding: 10px 12px;
+                        outline: none;
+                        font-family: "Open Sans", sans-serif;
+                    }
+                }
+            }
+
+            .message-group {
+                display: flex;
+                flex-direction: column;
+
+                textarea {
+                    width: 100%;
+                    height: 123px;
+                    border-radius: 20px;
+                    background-color: #f2f2f2;
+                    border: none;
+                    padding: 10px 12px;
+                    outline: none;
+                    font-family: "Open Sans", sans-serif;
+                }
+            }
+
+            .gallery-title {
+                font-family: "Open Sans", sans-serif;
+            }
+
+            .gallery {
+                display: flex;
+                gap: 20px;
+                justify-content: space-between;
+
+                .gallery-item {
+                    width: 31%;
+
+                    img {
+                        width: 100%;
+                        height: 120px;
+                        object-fit: cover;
+                        display: block;
+                        margin-bottom: 10px;
+                    }
+
+                    input {
+                        margin-right: 5px;
+                    }
+                }
+            }
+
+            .button-box {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                button {
+                    width: 42%;
+                    background-color: #71c1d2;
+                    color: white;
+                    padding-block: 12px;
+                    border-radius: 50px;
+                    border: none;
+                    cursor: pointer;
+                    font-family: "Open Sans", sans-serif;
+                    font-size: 16px;
+                    font-weight: 700;
+                    transition: 0.3s;
+                }
+
+                button:hover {
+                    background-color: #58B6CA;
+                }
+            }
+        }
+    }
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: rgb(51, 51, 51);
+    width: 100%;
+    padding-block: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+
+    p {
+        color: white;
+        text-align: center;
+        font-family: "Open Sans", sans-serif;
+        font-size: 14px;
+
+        a {
+            font-family: "Open Sans", sans-serif;
+            text-decoration: underline;
+            color: rgb(188, 198, 249);
+        }
+
+        a:hover {
+            text-decoration: none;
+            color: darkgray;
+        }
+    }
+}
